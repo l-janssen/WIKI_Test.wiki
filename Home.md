@@ -1,1 +1,1 @@
-Welcome to the WIKI_Test wiki!
+Welcome to the RenderingArchitecture(RA) Wiki.
